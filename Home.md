@@ -4,5 +4,5 @@ Welcome to the webappswg wiki!
 
 ### TPAC 
 
- * [Agend for 2021](https://github.com/w3c/webappswg/wiki/TPAC-2021)
+ * [Agenda for 2021](https://github.com/w3c/webappswg/wiki/TPAC-2021)
  * [Agenda for 2020]()
