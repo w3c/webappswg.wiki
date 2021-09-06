@@ -2,7 +2,7 @@ Welcome to the webappswg wiki!
 
 ## Upcoming meetings
 
- * [TPAC 2021](https://github.com/w3c/webappswg/wiki/TPAC-2021)
+ * [TPAC 2021](https://github.com/w3c/webappswg/wiki/TPAC-2021) - Meeting agenda and details. 26 October 2021. 
 
 ## Archive
 
