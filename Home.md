@@ -1,4 +1,4 @@
-Welcome to the webappswg wiki!
+Welcome to the [Web Applications Working Group](https://www.w3.org/2019/webapps/) wiki!
 
 ## Upcoming meetings
 
