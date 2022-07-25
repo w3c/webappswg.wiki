@@ -1,3 +1,7 @@
+Here are [instructions on how to request wide review](https://www.w3.org/Guide/documentreview/#how_to_get_horizontal_review).
+
+* The TAG can provide feedback on nearly any Web-related specification. To get TAG feedback, open a review issue in their [design-reviews repository](https://github.com/w3ctag/design-reviews).
+
 * Accessibility FAST Checklist ->
 https://w3c.github.io/apa/fast/checklist.html
 
