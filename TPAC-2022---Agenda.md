@@ -11,32 +11,33 @@ This is the (draft) agenda of the [TPAC 2022](https://www.w3.org/2022/09/TPAC/) 
 
 This is a **draft**; sessions are not confirmed unless noted. All times Vancouver.
 
-* 09:00-09:15: Welcome
-* 09:15-10:00: 
+* 09:00-09:30: Welcome + administrivia 
+* 09:30-10:00: 
 * 10:00-10:30: 
 * 10:30-11:00: Coffee break
 * 11:00-12:00: 
 * 12:00-12:30:
-* 12:30-13:30: Lunch 
+* 12:30-13:30: Lunch - 1 hour
 * 13:30-14:00: 
-* 14:00-15:00: 
-* 15:00-15:30: 
-* 15:30-16:00: Coffee break
+* 14:00-14:30:
+* 15:00-15:30: Coffee break
+* 15:30-16:00: 
 * 16:00-17:00:
 
-# 13 September agenda
+## 13 September agenda
 
-* 09:00-09:15: Announcements
-* 09:15-10:00: 
+* 09:00-09:30: Administrivia 
+* 09:30-10:00: 
 * 10:00-10:30: 
 * 10:30-11:00: Coffee break
 * 11:00-12:00: 
 * 12:00-12:30:
-* 12:30-13:30: Lunch 
+* 12:30-13:30: Lunch - 1 hour
 * 13:30-14:00: 
-* 14:00-15:00: 
-* 15:00-15:30: 
-* 15:30-16:00:
+* 14:00-14:30:
+* 15:00-15:30: Coffee break
+* 15:30-16:00: 
+* 16:00-17:00:
 
 ## Meeting Participation Policies
 
